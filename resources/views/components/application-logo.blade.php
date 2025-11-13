@@ -1,0 +1,1 @@
+<img src="{{ asset('storage/logobaru.png') }}" alt="{{ config('app.name') }} Logo" class="w-20 h-20 object-contain">
